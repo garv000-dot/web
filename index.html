@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="brand">
+          <h1>My Brand</h1>
+        </div>
+        <!-- <button class="toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button> -->
+        <ul class="link" id="link">
+          <li><a href="">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- banner -->
+    <section class="hero" id="home">
+      <img src="./images/Banner.jpg" alt="gambar2" class="banner-image">
+      <div class="hero-text-with-image">
+        <img src="./images/burger.png" alt="Burger" class="hero-image">
+      <div class="hero-text">
+        <h2>Makanan Lezat Untuk Anda</h2>
+        <p>Nikmati berbagai makanan lezat dengan harga yang terjangkau</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- Card -->
+    <section class="features" id="about">
+      <h2>Our Menu</h2>
+      <div class="cardcontainer">
+        <div class="card">
+          <img src="./images/burger.png" alt="">
+          <h3>Beef Burger</h3>
+          <p>Lezat dan juicy, disajikan dengan kentang goreng</p>
+        </div>
+        <div class="card">
+          <img src="./images/chicken-burger.png" alt="">
+          <h3>Chicken Burger</h3>
+          <p>Lezat dan juicy, disajikan dengan kentang goreng</p>
+        </div>
+        <div class="card">
+          <img src="./images/taco.png" alt="">
+          <h3>Taco</h3>
+          <p>Lezat dan juicy, disajikan dengan kentang goreng</p>
+        </div>
+        <div class="card">
+          <img src="./images/chicken.png" alt="">
+          <h3>Fried Chicken</h3>
+          <p>Lezat dan juicy, disajikan dengan kentang goreng</p>
+        </div>
+        <div class="card">
+          <img src="./images/pizza.png" alt="">
+          <h3>Pepperoni Pizza</h3>
+          <p>Lezat, juicy, dan keju mozarella</p>
+        </div>
+        <div class="card">
+          <img src="./images/fried-potatoes.png" alt="">
+          <h3>French Fries</h3>
+          <p>Lezat, Gurih, dan kentang pilihan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- form-section -->
+
+    <section class="order">
+      <h2>Form Pemesanan</h2>
+      <form class="order-form">
+        <div class="label-order">
+          <label for="name">Nama</label>
+          <input type="text" name="name" required/>
+        </div>
+        
+        <div class="label-order">
+          <label for="food">Pilih Menu</label>
+          <select id="food">
+            <option>Beef Burger</option>
+            <option>Chicken Burger</option>
+            <option>Taco</option>
+          </select>
+        </div>
+          
+        <div class="label-order">
+          <label for="qty">Jumlah</label>
+          <input type="number" id="qty" min="1" value="1" required/>
+        </div>
+
+        <div class="label-order">
+          <label for="address">Alamat Pengantaran</label>
+          <textarea id="address" rows="3" required></textarea>
+        </div>
+
+        <button type="submit">Pesan Sekarang</button>
+      </form>
+    </section>
+
+    <!-- footer -->
+    <footer>
+      <p>&copy; 2025 Delicious Food, Made with pure Hand Made Specially for you.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
